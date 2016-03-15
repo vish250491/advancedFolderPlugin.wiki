@@ -46,49 +46,42 @@ The database should be unique as appId,pluginId, instanceId, tag and obj. Here t
 The Database schema is as follows:
 Tag Name - “AdvanceFolderInfo”
 
-{
-"content" : {
- 			"carouselImages": [ {
-				"url" : "",
-				"title" : "",
-				"link" : ""
-}],
-  	 	"body": "",
-		"entity": [
-				{
-				    "id": 1,
- 				   "title": "folder1",
-link : ‘’
-	"items": [
-				      {
-				        "id": 11,
-				        "title": "folder1.1",
-				        "items": [
-				          {
-				            "id": 111,
-				            "title": "plugin1.1.1",
-				            "items": []
-				          }
-				        ]
-				      },
-				      {
- 				       "id": 12,
-				        "title": "plugin1.2",
-  				        "items": []
-				      }
-				    ]
-				  }
+    {
+    "content": {
+    "carouselImages": [{
+            "url": "",
+            "title": "",
+            "link": ""
+        }],
+        "body": "",
+        "entity": [{
+                "id": 1,
+                "title": "folder1",
+                link: ‘’ "items": [{
+                    "id": 11,
+                    "title": "folder1.1",
+                    "items": [{
+                        "id": 111,
+                        "title": "plugin1.1.1",
+                        "items": []
+                    }]
+                }, {
+                    "id": 12,
+                    "title": "plugin1.2",
+                    "items": []
+                }]
+            }
 
-],
+        ],
 
-"design" : {
-"itemListLayout" : "",
-"bgImageMostDevices" : "",
-"bgImageIphone" : "",
-"bgImageIpad" : "",
-"bgImageTablet" : ""
-}
-}
+        "design": {
+            "itemListLayout": "",
+            "bgImageMostDevices": "",
+            "bgImageIphone": "",
+            "bgImageIpad": "",
+            "bgImageTablet": ""
+        }
+    }
 
 
 #4. Front-end:

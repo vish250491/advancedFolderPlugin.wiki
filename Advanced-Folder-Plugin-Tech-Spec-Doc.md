@@ -133,13 +133,13 @@ There are two options to modify the look and feel of the widget:
 ## b. Widget Panel(App): PENDING
 
 
-#6. Unit Testing Framework and Test Runner:
+#5. Unit Testing Framework and Test Runner:
 	
 Karma : A test runner.
 Jasmine : A behavior-driven development framework for testing JavaScript code  mostly used in angularJS unit testing.
 
 
-# FAQ
+#6. FAQ
 ## APP
 * Q1. What happens when you click on a container?  
  The container you’ve clicked on will transition in like a normal page and will show you all of the plugins and other containers that exist inside of it.

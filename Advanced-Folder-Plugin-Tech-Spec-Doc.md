@@ -86,7 +86,7 @@ Tag Name - “AdvanceFolderInfo”
 
 #4. Front-end:
 
-The plugin is divided into three main sections:
+The plugin is divided into two main sections:
 
 ##a. Control Panel(CP) :
 This will provide user with basic CRUD operations for the data to be shown on the widget section. 

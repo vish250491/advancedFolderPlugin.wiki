@@ -130,7 +130,11 @@ There are two options to modify the look and feel of the widget:
 
 
 
-## b. Widget Panel(App): PENDING
+## b. Widget Panel(App): 
+Widget: This is the basic Emulator where user can see the real-time changes whenever there is any change in control panel. User can see containers and plugins list inside a listLayout.
+user can navigate inside the folder. By clicking on plugin user can navigate to that particular plugin.
+after that on pressing back button, it again get back to Advance Folder Root layout.
+
 
 
 #5. Unit Testing Framework and Test Runner:
